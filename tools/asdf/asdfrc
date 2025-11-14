@@ -1,0 +1,10 @@
+# ASDF Configuration
+
+# Enable legacy version files (.ruby-version, .node-version, etc.)
+legacy_version_file = yes
+
+# Disable automatic reshimming
+disable_plugin_short_name_repository = no
+
+# Always keep downloaded versions
+always_keep_download = no

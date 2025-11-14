@@ -1,0 +1,34 @@
+# Dotfiles TODO
+# This file should be removed or renamed when copying to your repo
+
+# ZSH compilation files
+.zcompdump*
+*.zwc
+.zsh_sessions/
+
+# Local/private files
+*.local
+.env.local
+.secrets
+
+# Editor temporary files
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs and caches
+*.log
+.cache/
+
+# Temporary files
+*.tmp
+*.bak
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+Thumbs.db

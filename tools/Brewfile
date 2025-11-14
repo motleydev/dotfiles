@@ -1,0 +1,130 @@
+# Taps
+tap "homebrew/bundle"
+tap "homebrew/services"
+tap "homebrew/cask-fonts"
+
+# Core tools
+brew "git"
+brew "git-lfs"
+brew "zsh"
+brew "bash"
+brew "coreutils"
+brew "findutils"
+brew "gnu-sed"
+brew "gawk"
+brew "wget"
+brew "curl"
+brew "gnupg"
+brew "openssh"
+
+# Modern CLI tools
+brew "eza"          # Better ls
+brew "bat"          # Better cat
+brew "fd"           # Better find
+brew "ripgrep"      # Better grep
+brew "fzf"          # Fuzzy finder
+brew "zoxide"       # Smarter cd
+brew "atuin"        # Better shell history
+brew "jq"           # JSON processor
+brew "yq"           # YAML processor
+brew "tldr"         # Simplified man pages
+brew "htop"         # Better top
+brew "ncdu"         # Disk usage analyzer
+brew "duf"          # Better df
+brew "dust"         # Better du
+brew "procs"        # Better ps
+brew "sd"           # Better sed
+brew "choose"       # Better cut/awk
+brew "hyperfine"    # Command benchmarking
+
+# AI/LLM Tools
+brew "ollama"       # Local LLM runner
+cask "diffusionbee" # Stable Diffusion UI
+
+# Development tools
+brew "asdf"         # Version manager
+brew "gh"           # GitHub CLI
+brew "vim"          # Editor
+brew "neovim"       # Modern vim
+brew "tmux"         # Terminal multiplexer
+brew "tree"         # Directory viewer
+brew "watch"        # Execute command repeatedly
+brew "direnv"       # Directory-specific env vars
+brew "make"         # Build automation
+brew "cmake"        # Cross-platform build
+
+# Programming languages and tools
+brew "node"         # Node.js
+brew "python@3.11"  # Python
+brew "go"           # Go
+brew "rust"         # Rust
+brew "poetry"       # Python dependency management
+brew "pyenv"        # Python version management
+brew "rbenv"        # Ruby version management
+
+# Database tools
+brew "postgresql@14"
+brew "redis"
+brew "sqlite"
+brew "mysql"
+brew "clickhouse"   # Analytics database
+
+# Cloud tools
+brew "awscli"
+brew "terraform"
+brew "pulumi"
+brew "kubectl"
+brew "helm"
+brew "k9s"          # Kubernetes TUI
+brew "minikube"     # Local Kubernetes
+
+# Container tools
+brew "docker"
+brew "docker-compose"
+brew "dive"         # Docker image explorer
+brew "lazydocker"   # Docker TUI
+
+# Networking tools
+brew "httpie"       # HTTP client
+brew "nmap"         # Network scanner
+brew "mtr"          # Network diagnostic
+brew "ngrok"        # Expose local servers
+brew "proxyman-cli" # HTTP debugging
+
+# Security tools
+brew "gnupg"
+brew "pass"         # Password manager
+brew "age"          # Modern encryption
+
+# Media tools (for Fabric AI)
+brew "yt-dlp"       # YouTube downloader
+brew "ffmpeg"       # Media processing
+brew "pandoc"       # Document converter
+
+# Monitoring
+brew "glances"      # System monitoring
+brew "bandwhich"    # Network utilization
+
+# Casks (GUI applications)
+cask "iterm2"
+cask "visual-studio-code"
+cask "cursor"
+cask "docker"
+cask "orbstack"
+cask "raycast"
+cask "1password"
+cask "slack"
+cask "zoom"
+cask "postman"
+cask "proxyman"
+cask "tableplus"    # Database GUI
+cask "redis-insight"
+cask "mongodb-compass"
+cask "pgadmin4"
+
+# Fonts
+cask "font-fira-code"
+cask "font-jetbrains-mono"
+cask "font-cascadia-code"
+cask "font-sf-mono"
+cask "font-hack-nerd-font"

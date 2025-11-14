@@ -1,0 +1,88 @@
+[user]
+    email = themotleydev@gmail.com
+    name = Jesse Martin
+
+[core]
+    excludesfile = ~/.config/git/ignore
+    attributesfile = ~/.config/git/attributes
+    editor = vim
+    whitespace = fix,-indent-with-non-tab,trailing-space,cr-at-eol
+    pager = less -FRX
+    autocrlf = input
+
+[init]
+    defaultBranch = main
+
+[color]
+    ui = auto
+    branch = auto
+    diff = auto
+    interactive = auto
+    status = auto
+
+[alias]
+    # Shortcuts
+    co = checkout
+    ci = commit
+    st = status -sb
+    br = branch
+    df = diff
+    dc = diff --cached
+    
+    # Logging
+    lg = log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit
+    ll = log --pretty=format:"%C(yellow)%h%Cred%d\\ %Creset%s%Cblue\\ [%cn]" --decorate --numstat
+    
+    # Useful commands
+    undo = reset HEAD~1 --mixed
+    amend = commit --amend --reuse-message=HEAD
+    wip = !git add -A && git commit -m "WIP"
+    save = !git add -A && git commit -m "SAVEPOINT"
+    
+    # List aliases
+    aliases = config --get-regexp alias
+    
+    # Find commits by commit message
+    find = "!f() { git log --pretty=format:'%C(yellow)%h  %Cblue%ad  %Creset%s%Cgreen  [%cn] %Cred%d' --decorate --date=short --grep=$1; }; f"
+    
+    # Remove branches that have been merged
+    cleanup = "!git branch --merged | grep -v '\\*' | xargs -n 1 git branch -d"
+
+[push]
+    default = current
+    autoSetupRemote = true
+
+[pull]
+    rebase = true
+
+[fetch]
+    prune = true
+
+[diff]
+    tool = vimdiff
+    algorithm = histogram
+
+[merge]
+    tool = vimdiff
+    conflictstyle = diff3
+
+[rerere]
+    enabled = true
+
+[help]
+    autocorrect = 1
+
+[credential]
+    helper = osxkeychain
+
+[filter "lfs"]
+    clean = git-lfs clean -- %f
+    smudge = git-lfs smudge -- %f
+    process = git-lfs filter-process
+    required = true
+
+[includeIf "gitdir:~/work/"]
+    path = ~/.config/git/work
+
+[includeIf "gitdir:~/personal/"]
+    path = ~/.config/git/personal

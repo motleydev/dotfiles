@@ -1,0 +1,6 @@
+#!/usr/bin/env zsh
+# Create a directory and cd into it
+
+mkcd() {
+    mkdir -p "$@" && cd "$_"
+}

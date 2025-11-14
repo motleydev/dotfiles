@@ -1,0 +1,69 @@
+# Global Git ignore file
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*~
+*.swp
+*.swo
+
+# IDE files
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.project
+.settings/
+
+# Dependencies
+node_modules/
+bower_components/
+vendor/
+.bundle/
+
+# Build outputs
+dist/
+build/
+out/
+target/
+*.log
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+.sass-cache/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+
+# Ruby
+*.gem
+.rspec
+.rvmrc
+.ruby-version
+.ruby-gemset
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Others
+.history/
+.cache/
